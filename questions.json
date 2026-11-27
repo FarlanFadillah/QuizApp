@@ -1,0 +1,42 @@
+[
+  {
+    "category": "Programming",
+    "question": "Which language is primarily used to add interactivity to web pages?",
+    "options": ["HTML", "CSS", "JavaScript", "SQL"],
+    "answer": 2,
+    "explanation": "JavaScript is commonly used to add dynamic behavior and interactivity to web pages."
+  },
+  {
+    "category": "Programming",
+    "question": "What does CSS stand for?",
+    "options": [
+      "Computer Style Sheets",
+      "Cascading Style Sheets",
+      "Creative Styling System",
+      "Colorful Style Syntax"
+    ],
+    "answer": 1,
+    "explanation": "CSS stands for Cascading Style Sheets. It controls the presentation and layout of web documents."
+  },
+  {
+    "category": "Web Development",
+    "question": "Which HTTP method is commonly used to retrieve data from a server?",
+    "options": ["POST", "PATCH", "DELETE", "GET"],
+    "answer": 3,
+    "explanation": "GET is the HTTP method conventionally used to request and retrieve a resource."
+  },
+  {
+    "category": "Databases",
+    "question": "Which SQL command is used to retrieve records from a table?",
+    "options": ["SELECT", "INSERT", "UPDATE", "DROP"],
+    "answer": 0,
+    "explanation": "SELECT retrieves data from one or more database tables."
+  },
+  {
+    "category": "Programming",
+    "question": "Which data structure stores values as key-value pairs in JavaScript?",
+    "options": ["Array", "String", "Object", "Boolean"],
+    "answer": 2,
+    "explanation": "A JavaScript object stores properties as key-value pairs."
+  }
+]
